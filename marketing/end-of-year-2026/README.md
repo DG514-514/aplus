@@ -2,7 +2,7 @@
 
 Three campaign variations. Each one has its own hero image, email and text message.
 
-| # | Theme | Best audience | Email file | Email image (1200×600) | Text image (1080×1080) |
+| # | Theme | Best audience | Email file | Email image (1200×750) | Text image (1080×1080) |
 |---|-------|---------------|-----------|-----------|-----------|
 | 1 | **Fresh Start for 2027** (New Year, confetti) | Everyone / general list | `email-1-fresh-start.html` | `public/img/email/eoy26-1.jpg` | `public/img/email/eoy26-1-mms.jpg` |
 | 2 | **Semester's Done: Leave the Mess to Us** (move-out, deposit) | Students moving out over break | `email-2-semester-done.html` | `public/img/email/eoy26-2.jpg` | `public/img/email/eoy26-2-mms.jpg` |

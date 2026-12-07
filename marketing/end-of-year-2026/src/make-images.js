@@ -1,6 +1,7 @@
 // Renders the three hero images for the End-of-Year 2026 blast.
 // Usage: node marketing/end-of-year-2026/src/make-images.js
-// Output: public/img/email/eoy26-{1,2,3}.jpg (1200x600, shown at 600x300 in email = retina-sharp)
+// Output: public/img/email/eoy26-{1,2,3}.jpg (1200x750 email banner, shown at 600px wide = retina-sharp)
+//         public/img/email/eoy26-{1,2,3}-art.jpg (1200x600 art only, used by make-mms.js)
 const { chromium } = require('playwright');
 const path = require('path');
 const OUT = path.resolve(__dirname, '../../../public/img/email');
@@ -122,14 +123,22 @@ function img3() {
 </svg>`;
 }
 
+// Bottom strip on the email banners: partner line + contact email.
+const strip = `<div style="height:150px;background:${C.deep};display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;font-family:Montserrat,Inter,sans-serif">
+  <div style="color:${C.gold};font-weight:800;font-size:22px;letter-spacing:6px">PROUD PARTNERS OF TERRAZUL</div>
+  <div style="color:${C.cream};font-weight:600;font-size:28px">Professional cleaning services, available exclusively at Terrazul</div>
+  <div style="color:${C.mint};font-weight:700;font-size:28px">info@apluscleaningsolution.com</div></div>`;
+
 (async () => {
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1200, height: 600 } });
+  const page = await browser.newPage({ viewport: { width: 1200, height: 750 } });
   for (const [i, svg] of [img1(), img2(), img3()].entries()) {
-    await page.setContent(`<html><head><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=block" rel="stylesheet"><style>body{margin:0}</style></head><body>${svg}</body></html>`);
+    await page.setContent(`<html><head><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=block" rel="stylesheet"><style>body{margin:0}svg{display:block}</style></head><body>${svg}${strip}</body></html>`);
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(300);
-    await page.screenshot({ path: `${OUT}/eoy26-${i + 1}.jpg`, type: "jpeg", quality: 88 });
+    // art only (used by the square text-message images) and the email banner with the strip
+    await page.screenshot({ path: `${OUT}/eoy26-${i + 1}-art.jpg`, type: 'jpeg', quality: 88, clip: { x: 0, y: 0, width: 1200, height: 600 } });
+    await page.screenshot({ path: `${OUT}/eoy26-${i + 1}.jpg`, type: 'jpeg', quality: 88 });
   }
   await browser.close();
   console.log('done');

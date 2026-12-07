@@ -61,7 +61,7 @@ const email = (v) => {
     <tr><td align="center" style="padding:22px 0;background:#3c4838;">
       <img src="${SITE}/img/logo-white.png" width="150" alt="A+ Cleaning Solutions" style="display:block;border:0;width:150px;height:auto;">
     </td></tr>
-    <tr><td><a href="${url}"><img src="${SITE}/img/email/eoy26-${v.n}.jpg" width="600" alt="${v.alt}" style="display:block;border:0;width:100%;max-width:600px;height:auto;"></a></td></tr>
+    <tr><td><a href="${url}"><img src="${SITE}/img/email/eoy26-${v.n}.jpg" width="600" alt="${v.alt}. Proud partners of Terrazul: professional cleaning services, available exclusively at Terrazul. info@apluscleaningsolution.com" style="display:block;border:0;width:100%;max-width:600px;height:auto;"></a></td></tr>
     <tr><td class="px" style="padding:36px 44px 8px;">
       <h1 class="h1" style="margin:0 0 14px;font-family:${F};font-size:32px;line-height:1.2;font-weight:800;color:#3c4838;">${v.head}</h1>
       <p style="margin:0;font-family:${B};font-size:16px;line-height:1.65;color:#2c3529;">${v.body}</p>
