@@ -13,10 +13,10 @@ Three campaign variations. Each one has its own hero image, email and text messa
 
 ## Quickest way to send an email: insert one image
 
-If you'd rather not use the HTML email files, each variation has an **all-in-one email image** with the art, prices, a **Book Now** button, website, email and the Terrazul partner line:
+If you'd rather not use the HTML email files, each variation has an **all-in-one email image** with the art, prices, website, email and the Terrazul partner line (no button: you add your own hyperlink):
 `public/img/email/eoy26-1-flyer.jpg` · `eoy26-2-flyer.jpg` · `eoy26-3-flyer.jpg`
 
-⚠️ **An image pasted into an email is NOT clickable by itself**, and the "Book Now" button in it is just part of the picture. Add a link to the image after you insert it. Then a tap anywhere on the image (button included) opens the booking form:
+⚠️ **An image pasted into an email is NOT clickable by itself.** Put your booking hyperlink in the email text, and optionally link the image too, so a tap anywhere on it opens the booking form:
 
 **Link:** `https://apluscleaningsolution.com/#contact`
 
@@ -38,7 +38,7 @@ If you'd rather not use the HTML email files, each variation has an **all-in-one
 
 ## Text message blasts
 
-**Where's the "Book Now" button?** A regular text (SMS or picture message) **can't have a real button**. The tappable link is the button. In every text below it sits on its own line, labelled `👉 BOOK NOW:` or `BOOK NOW:`, and the button in each image says *"Book Now: tap the link below ↓"* to point people to it. The link starts with `https://`, so iPhone and Android make it tappable. Tapping the picture only opens it full-screen.
+**Where's the "Book Now" button?** A regular text (SMS or picture message) **can't have a real button**. The tappable link is the button. In every text below it sits on its own line, labelled `👉 BOOK NOW:` or `BOOK NOW:`. The images have no buttons, so the link in the text is what people tap. The link starts with `https://`, so iPhone and Android make it tappable. Tapping the picture only opens it full-screen.
 
 > **Want a real tappable button?** That needs **RCS business messaging** (supported on Android and on iPhones with iOS 18 or later). It adds buttons like "Book Now" and "Call Us" under the message. It needs a verified business sender through a texting platform that supports RCS (for example Twilio, Sinch or Infobip), which usually takes a few weeks to get approved. Your platform's "suggested action" or "button" field would use: label `Book Now` → `https://apluscleaningsolution.com/#contact`. People who can't receive RCS automatically get the regular text.
 
