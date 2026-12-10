@@ -51,6 +51,51 @@
   </header>
 
   <main id="main">
+    <!-- Holiday promotion (hidden automatically after Dec 31 — see main.js) -->
+    <section class="promo" id="holiday" aria-labelledby="promo-heading" data-promo-ends="2027-01-01T00:00:00">
+      <div class="promo-sky">
+        <div class="promo-snow" aria-hidden="true"></div>
+        <div class="container promo-top">
+          <div class="promo-copy">
+            <span class="promo-eyebrow">Holiday savings</span>
+            <h2 id="promo-heading">Give the Gift of Clean.</h2>
+            <p>Come home to a spotless place.</p>
+            <a class="btn promo-btn" href="#contact" data-promo-book>Claim Holiday Pricing</a>
+          </div>
+          <svg class="promo-gift" viewBox="0 0 220 200" aria-hidden="true">
+            <ellipse cx="110" cy="188" rx="90" ry="9" fill="rgba(44,53,41,.35)"/>
+            <rect x="40" y="70" width="140" height="115" rx="6" fill="#f7f6f2"/>
+            <rect x="30" y="52" width="160" height="30" rx="5" fill="#fff"/>
+            <rect x="100" y="52" width="20" height="133" fill="#3c4838"/>
+            <path d="M110 52c-20-30-58-28-52-6 4 12 30 10 52 6zM110 52c20-30 58-28 52-6-4 12-30 10-52 6z" fill="#e2b04a"/>
+            <circle cx="110" cy="50" r="8" fill="#c9952f"/>
+            <path d="M118 52l40 48" stroke="#2c3529" stroke-width="1.2"/>
+            <g transform="rotate(14 172 118)"><path d="M150 100h38a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4h-38l-10-17z" fill="#e2b04a"/><text x="168" y="123" font-family="Montserrat,sans-serif" font-weight="800" font-size="15" fill="#2c3529" text-anchor="middle">A+</text></g>
+            <path d="M196 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#e2b04a"/>
+            <path d="M24 20l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#e2b04a"/>
+          </svg>
+        </div>
+      </div>
+      <div class="promo-prices">
+        <div class="container">
+          <p class="promo-eyebrow center">Holiday pricing · Ends Dec 31</p>
+          <ul class="promo-cards">
+            <li><a href="#contact" data-promo-book="Studio — $80"><span>Studio</span><strong>$80</strong></a></li>
+            <li><a href="#contact" data-promo-book="1 Bed — $90" data-bedrooms="1"><span>1 Bed</span><strong>$90</strong></a></li>
+            <li><a href="#contact" data-promo-book="2 Bed — $120" data-bedrooms="2"><span>2 Bed</span><strong>$120</strong></a></li>
+            <li><a href="#contact" data-promo-book="4 Bed — $150" data-bedrooms="4"><span>4 Bed</span><strong>$150</strong></a></li>
+          </ul>
+          <p class="promo-contact"><a href="mailto:info@apluscleaningsolution.com">info@apluscleaningsolution.com</a></p>
+        </div>
+      </div>
+      <div class="promo-partner">
+        <div class="container">
+          <span class="promo-eyebrow">Proud partners of Terrazul</span>
+          <p>Professional cleaning services, available exclusively at Terrazul</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
