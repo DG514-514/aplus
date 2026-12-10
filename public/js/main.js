@@ -43,8 +43,9 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
   // Holiday promotion: hide once it has ended; price cards pre-fill the booking form.
-  const promo = document.querySelector('[data-promo-ends]');
-  if (promo && new Date() >= new Date(promo.dataset.promoEnds)) promo.remove();
+  document.querySelectorAll('[data-promo-ends]').forEach((promo) => {
+    if (new Date() >= new Date(promo.dataset.promoEnds)) promo.remove();
+  });
   document.querySelectorAll('[data-promo-book]').forEach((link) => {
     link.addEventListener('click', () => {
       const offer = link.dataset.promoBook;
