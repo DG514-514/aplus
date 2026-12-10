@@ -435,3 +435,4 @@ html[lang="es"] .auth-quote { font-size: clamp(1.7rem, 3vw, 2.6rem); }
   .promo-gift { max-width: 170px; order: -1; }
   .promo-cards { grid-template-columns: repeat(2, 1fr); gap: 12px; }
 }
+#holiday-bottom { margin-bottom: 64px; }
