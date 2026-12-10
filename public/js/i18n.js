@@ -74,6 +74,16 @@ window.I18N = (() => {
     'Cancelled': 'Cancelado',
 
     /* ---------- Website ---------- */
+    'Holiday savings': 'Ofertas navideñas',
+    'Give the Gift of Clean.': 'Regala limpieza.',
+    'Come home to a spotless place.': 'Vuelve a casa a un lugar impecable.',
+    'Claim Holiday Pricing': 'Aprovecha la oferta navideña',
+    'Holiday pricing · Ends Dec 31': 'Precios navideños · Hasta el 31 de dic.',
+    '1 Bed': '1 hab.',
+    '2 Bed': '2 hab.',
+    '4 Bed': '4 hab.',
+    'Proud partners of Terrazul': 'Orgullosos socios de Terrazul',
+    'Professional cleaning services, available exclusively at Terrazul': 'Servicios de limpieza profesional, disponibles exclusivamente en Terrazul',
     'A+ Cleaning Solutions | Clean Apartments. No Hassle.': 'A+ Cleaning Solutions | Apartamentos limpios. Sin complicaciones.',
     'Professional dorm and student housing cleaning. Weekly, bi-weekly or monthly plans from vetted, trained cleaning teams — so students can focus on being students.': 'Limpieza profesional de dormitorios y viviendas estudiantiles. Planes semanales, quincenales o mensuales con equipos verificados y capacitados, para que los estudiantes se enfoquen en estudiar.',
     'Main': 'Principal',

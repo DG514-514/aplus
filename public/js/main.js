@@ -42,6 +42,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 
+  // Holiday promotion: hide once it has ended; price cards pre-fill the booking form.
+  const promo = document.querySelector('[data-promo-ends]');
+  if (promo && new Date() >= new Date(promo.dataset.promoEnds)) promo.remove();
+  document.querySelectorAll('[data-promo-book]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const offer = link.dataset.promoBook;
+      const beds = document.getElementById('inq-bedrooms');
+      const msg = document.getElementById('inq-message');
+      const plan = document.getElementById('inq-plan');
+      if (plan) plan.value = 'One-Time';
+      if (beds && link.dataset.bedrooms) beds.value = link.dataset.bedrooms;
+      if (msg && offer) {
+        const note = `Holiday pricing: ${offer}`;
+        msg.value = msg.value.replace(/^Holiday pricing: .*(\n|$)/, '');
+        msg.value = msg.value ? `${note}\n${msg.value}` : note;
+      }
+    });
+  });
+
   // Plan buttons pre-select the plan in the booking form
   const planSelect = document.getElementById('inq-plan');
   document.querySelectorAll('[data-plan]').forEach((btn) => {
